@@ -29,5 +29,4 @@ The server-side system used involves managers, engines, accessors, and contracts
 * Normal Contracts are interfaces that allow projects to use other project's stuff.
 * └── They are used a lot in managers to call Accessors and Engines.
 
-To make all of those things above work together,  DontPanic.Helpers provide a ProxyFactory that used interfaces of functions to make a proxy (or copy) of code from say an Engine so it can be called in a Manager.
-
+To make all of those things above work together,  DontPanic.Helpers provides a class named ProxyFactory that uses interfaces to make a proxy (or copy) of code from somewhere so it can be used elsewhere, like a proxy of an Engine so it can be called in a Manager
